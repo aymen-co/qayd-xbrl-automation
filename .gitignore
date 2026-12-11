@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Editors
+.vscode/
+.idea/
+
+# Excel workbooks and app output: company files, the Qayd template and generated files are never committed
+*.xlsx
+*.xlsm
+*.xls
+*.xlsb
+*.csv
+*.log
